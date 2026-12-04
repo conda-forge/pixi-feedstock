@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.85.0"
+  version: "0.86.0"
 
 package:
   name: pixi
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e721f21c5e3c5cf6c608392a55b2d65c7d625052d77d233b67452deb35799bf2
+  sha256: 20bc6933bbf2cea1294ae82ba159493d91826c5c84aaf7dbcda2ce81def8ebc2
   patches:
     # TODO: Remove this patch with the next Pixi release that includes the Linux ARM64 PGO fix.
     - pgo-linux-aarch64.patch
