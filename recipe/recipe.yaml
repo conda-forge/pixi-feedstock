@@ -115,7 +115,7 @@ requirements:
     - nushell
     # A version constraint keeps python out of the build variants.
     - python >=3.10
-    - pkg-config
+    - pkgconf
     - if: unix
       then: make
     - if: osx
